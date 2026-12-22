@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.work/
+.pnpm-store/
+.pnpm-cache/
+*.log
+.DS_Store
+coverage/
+dist-playground/
+CLAUDE.md

@@ -1,0 +1,8 @@
+packages:
+  - "."
+
+# Keep every downloaded package inside this folder, so installing touches nothing outside it.
+storeDir: .pnpm-store
+cacheDir: .pnpm-cache
+allowBuilds:
+  esbuild: true
